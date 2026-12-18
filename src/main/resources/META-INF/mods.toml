@@ -2,6 +2,9 @@ modLoader="javafml"
 loaderVersion="[47,)"
 license="All Rights Reserved"
 
+[[mixins]]
+config="turbomi.mixins.json"
+
 [[mods]]
 modId="turbomi"
 version="0.1.0-alpha"
