@@ -6,6 +6,7 @@
   "refmap": "turbomi.refmap.json",
   "client": [
     "emi.EmiTagsMixin",
-    "emi.EmiRecipeManagerMixin"
+    "emi.EmiRecipeManagerMixin",
+    "emi.ItemEmiStackMixin"
   ]
 }
