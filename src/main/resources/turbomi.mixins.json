@@ -7,6 +7,6 @@
   "client": [
     "emi.EmiTagsMixin",
     "emi.EmiRecipeManagerMixin",
-    "emi.ItemEmiStackMixin"
+    "emi.StackBatcherMixin"
   ]
 }
