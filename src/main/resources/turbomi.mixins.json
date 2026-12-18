@@ -5,6 +5,7 @@
   "compatibilityLevel": "JAVA_17",
   "refmap": "turbomi.refmap.json",
   "client": [
-    "emi.EmiTagsMixin"
+    "emi.EmiTagsMixin",
+    "emi.EmiRecipeManagerMixin"
   ]
 }
