@@ -1,5 +1,7 @@
 package com.tsuo1951.turbomi;
 
-public class TurboMI {
-  
+import net.minecraftforge.fml.common.Mod;
+
+@Mod("turbomi")
+public final class TurboMI {
 }
